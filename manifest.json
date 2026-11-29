@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "languages": {
+    "ast-ES": {
+      "sha256": "a50f68214863ed6d52e1d3700433d60d5863af0a4705bdebfb2bfa1dae54c4e1",
+      "bytes": 284032
+    },
+    "be-BY": {
+      "sha256": "0b2a8f712f67a7977e9d39bca3fd7d67d9c310513f61d34dac4cc143b43c5a09",
+      "bytes": 313244
+    },
+    "eo": {
+      "sha256": "ff2085b0b011c27aff2afc897f95ea8e80fba58d29b58f90ebec0af8d4c233be",
+      "bytes": 277281
+    },
+    "eu-ES": {
+      "sha256": "3102593808192b33d7e4667285a8bb95603e7b26f71e9f711eec6a0a2972f741",
+      "bytes": 265746
+    },
+    "gl-ES": {
+      "sha256": "5a41d56d393052e42824f011664c92fa72d7f5ea5d9529250ebd64622b0a483f",
+      "bytes": 273438
+    },
+    "gu-IN": {
+      "sha256": "8192cff7dd09fac006216a193f6d668bfdb0e637120990ea0776cd7647fc26f7",
+      "bytes": 306651
+    },
+    "hy-AM": {
+      "sha256": "1dc6214311046e42bb7baa8aad24e98ce302fba2cd4e5510be15b43965938b28",
+      "bytes": 309326
+    },
+    "is-IS": {
+      "sha256": "bb918a689452c2824365a3c777e60ea056e309296316b01ab8a06fe928900e8b",
+      "bytes": 281770
+    },
+    "ka-GE": {
+      "sha256": "f9b943a190b7455146b548c043a1c7bc3bdf5114f8ac496fb2beb08a9a7671a8",
+      "bytes": 323586
+    },
+    "mk-MK": {
+      "sha256": "de0d8686cc2a5769e20990fdc84e7415bbb5965f01741e29d8f5667ab6ecfa91",
+      "bytes": 314941
+    },
+    "mr-IN": {
+      "sha256": "7180fe52848aa46ee2e64dc742763cf4b37a84a7554f408c234481a66c3c2c95",
+      "bytes": 311876
+    },
+    "nn-NO": {
+      "sha256": "b6b7a7c85ebb073675aa991c4141111bcd10cc4c9200c790e24f11c63451fc61",
+      "bytes": 269532
+    },
+    "oc-FR": {
+      "sha256": "a798a791ad902c20a730b28d25dfe67ca6787fa78a4312b098ffbae4c235b415",
+      "bytes": 293452
+    },
+    "ur-PK": {
+      "sha256": "a69c5d5957faa1e432f9fbba307e62914da55a79c3f1e7aaa054999dfddc0ae6",
+      "bytes": 294209
+    },
+    "pa-IN": {
+      "sha256": "c4fb610c25c8fb6c51baad796a2c0ad480c59c70d91a1cc786560af62ed3d4b4",
+      "bytes": 315836
+    },
+    "ne-NP": {
+      "sha256": "22eb48c214694f8f1e145ff5e762e963407c6ca95652c99efa0ff3968c7d68ac",
+      "bytes": 304811
+    },
+    "kn-IN": {
+      "sha256": "894208011ac2a8ad467cb2d2abcc94a99495ea70be35d72eaf11c2a57319281f",
+      "bytes": 316996
+    },
+    "ml-IN": {
+      "sha256": "783248bdcf6542c6d51eaf800f8a24c5f972f200ae2de7cc4f900b3fcbdcdb6b",
+      "bytes": 329326
+    },
+    "te-IN": {
+      "sha256": "af2e8e7625cae89c7c584a8364f1bc467a0e9331657b78fe94cb4cafef3d70e6",
+      "bytes": 316112
+    },
+    "or-IN": {
+      "sha256": "b6f7d9ebe8a7a09243ebe3f975908a86378ed51b2c63de8a9a6511592843177f",
+      "bytes": 318532
+    },
+    "as-IN": {
+      "sha256": "515eb1ef26b261412f0d1e7dc659ee77a3b85e34ccd7fcc8b6a999c335db1a96",
+      "bytes": 314623
+    },
+    "sd-Arab-PK": {
+      "sha256": "67b97f7983d21e12550c4c9e4bcab2909bffb7a68fea59ed33ddc8ec4fd2551c",
+      "bytes": 285606
+    },
+    "si-LK": {
+      "sha256": "52991cc83d745bd7909393f3a8316c267365af1e81acb5c5e581ee442387ce93",
+      "bytes": 314824
+    },
+    "my-MM": {
+      "sha256": "4feecd07f7b4981d3ed808deccedf579e3464311abcfab202e74e873d7d2a7c9",
+      "bytes": 331092
+    },
+    "km-KH": {
+      "sha256": "da3c44794cac7513d0c4d542ec0bdafc164c1a7de4b18dd0b0f18467074243ef",
+      "bytes": 328323
+    },
+    "lo-LA": {
+      "sha256": "68d6a3d4e91033fa271938cdf3300dac825bc3bf9156ad1bbccb02d56afd92e0",
+      "bytes": 308254
+    },
+    "az-Latn-AZ": {
+      "sha256": "59e20a2fe703fd9920d9dc72483a2c60a60207299ca3cb461a25c122073f0a8a",
+      "bytes": 275114
+    },
+    "kk-KZ": {
+      "sha256": "86bb2ba1d96b1e14568938da7bc11527078a152429e1c5394b0e0ba314d30ab4",
+      "bytes": 302716
+    },
+    "uz-Latn-UZ": {
+      "sha256": "184ca83dc7e8c39ab7c95f4c35389b79c898fee44d544a6422aa6b4f4e641909",
+      "bytes": 270849
+    },
+    "mn-MN": {
+      "sha256": "62837e6f81f5b3cc9f40c6bb4e796c406311a098157289419d2def5bc905c1b3",
+      "bytes": 305039
+    },
+    "cy-GB": {
+      "sha256": "a330469878039d10b094e0547bb8638d5a11f289679bf0ac65904673d2f6c3c8",
+      "bytes": 270955
+    },
+    "ga-IE": {
+      "sha256": "a5aad09895ac395d4860c35aee8e29616e836862b8335d5df888716ad7654fda",
+      "bytes": 287698
+    },
+    "mt-MT": {
+      "sha256": "75da58888d791bf950d4e15dbcea28a1cda1d0cc11f9d32851bf08f229b22082",
+      "bytes": 290848
+    },
+    "am-ET": {
+      "sha256": "6cbe0773d8ae8ff41fe0c9b370ab473edd4563ec883255c10152958ba424f118",
+      "bytes": 305278
+    },
+    "bs-BA": {
+      "sha256": "ae67a4e5f592cb0792a50846b5a4da6406755a8e683a925ba023c94b04459852",
+      "bytes": 2048
+    },
+    "lb-LU": {
+      "sha256": "9b7efb34e31f80db60a08cc711c6a4d71b2fed4818d0b70623452692623bd156",
+      "bytes": 2007
+    },
+    "fy-NL": {
+      "sha256": "4f0e2921df585dcd73a1e355b8ec008460e1d5276801a9fc8e8f9a3233385741",
+      "bytes": 2000
+    },
+    "ha-NG": {
+      "sha256": "240e86809bde888d9004c894f405897c7b19dda571f96d942aa681e15576faf9",
+      "bytes": 2000
+    },
+    "yo-NG": {
+      "sha256": "e73a89d60a99dd6b79e9d02377aa91002468847a6b984fbe371bf5773fa3ebca",
+      "bytes": 2189
+    },
+    "ig-NG": {
+      "sha256": "43fd9c53dbf600da5042030a922e4ac2c2089c7d3dddd4d834eb8088f111c097",
+      "bytes": 2047
+    },
+    "zu-ZA": {
+      "sha256": "ecb8e7ebdf0a11bf365fae7143066c6991449bfacdbe185b7ae2eba5486efd23",
+      "bytes": 2063
+    },
+    "xh-ZA": {
+      "sha256": "9108a22ad38198c482bcd5d50889bb5327be85eb3f7f682961c206f5e2cadd4b",
+      "bytes": 2067
+    },
+    "so-SO": {
+      "sha256": "8737abaafa166e7b860f8a41cb8fc05219952d6a051579e8fb24cdf812cd3de1",
+      "bytes": 2041
+    },
+    "mi-NZ": {
+      "sha256": "669b38b8ce103da963ad75a949be6df405860723a2cfb1e741966cebb190899e",
+      "bytes": 2000
+    },
+    "haw-US": {
+      "sha256": "e9920ba6d33e6d723a0bf79720fd6b8cd7f651e1539498ca0bc4033e38638be1",
+      "bytes": 1991
+    },
+    "jv-ID": {
+      "sha256": "9ace157c60d703fad880b7f1929cafab62ec60765a89ba186ac11104f210be10",
+      "bytes": 1965
+    },
+    "su-ID": {
+      "sha256": "1762fdd6909caaf3ffc333ef5a9894e2e51aa8de0286ab223f5e266ae5b8be45",
+      "bytes": 1990
+    },
+    "ceb-PH": {
+      "sha256": "754984856a9140d0c84d233fb01a880280ce792ea615061ebbe17fe3e1c6d514",
+      "bytes": 2020
+    },
+    "ku-Latn-TR": {
+      "sha256": "408bdc7c392f89be8948f9a9f449ed146dbc6408d25f1df4d5192a7710cc17c1",
+      "bytes": 2087
+    },
+    "tg-Cyrl-TJ": {
+      "sha256": "176d1452121ac61c2cc13f9120ae5eafdd41ca16d60a7bbe2db2d949af7492f4",
+      "bytes": 2386
+    }
+  }
+}
